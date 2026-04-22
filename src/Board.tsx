@@ -201,7 +201,8 @@ export default function Board() {
           className={`score-item ${game.currentPlayer === "X" && !game.winner ? "active" : ""}`}
         >
           <span className="score-label">
-            ✕ {game.gameMode === "pvc" ? "Ty" : "Gracz 1"}
+            <span style={{ color: "var(--symbol-x)" }}>✕</span>{" "}
+            {game.gameMode === "pvc" ? "Ty" : "Gracz 1"}
           </span>
           <span className="score-value">{game.scoreX}</span>
         </div>
@@ -215,7 +216,8 @@ export default function Board() {
           className={`score-item ${game.currentPlayer === "O" && !game.winner ? "active" : ""}`}
         >
           <span className="score-label">
-            ○ {game.gameMode === "pvc" ? "Komputer" : "Gracz 2"}
+            <span style={{ color: "var(--symbol-o)" }}>○</span>{" "}
+            {game.gameMode === "pvc" ? "Komputer" : "Gracz 2"}
           </span>
           <span className="score-value">{game.scoreO}</span>
         </div>
